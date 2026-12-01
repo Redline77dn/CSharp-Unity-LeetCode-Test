@@ -8,7 +8,7 @@
   "files.insertFinalNewline": true,
   "files.autoSave": "off",
   "editor.parameterHints.enabled": false,
-  "chat.disableAIFeatures": true,
+  "chat.disableAIFeatures": false,
   "chat.agent.enabled": false,
   "github.copilot.enable": false
 }

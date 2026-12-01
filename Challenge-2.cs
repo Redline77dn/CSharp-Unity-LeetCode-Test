@@ -15,8 +15,22 @@
 // Input:  [1, 1, 1, 3, 3, 4, 3, 2, 4, 2]
 // Output: true
 
+private List<int> uniqueElements;
+
 // Implement:
 public bool ContainsDuplicate(int[] nums)
 {
-    // Your code
+    uniqueElements = new();
+    foreach(var entry in nums)
+    {
+        if (uniqueElements.Contains(entry))
+        {
+            return true;
+        }
+        else
+        {
+            uniqueElements.Add(entry);
+            return false;
+        }
+    }
 }

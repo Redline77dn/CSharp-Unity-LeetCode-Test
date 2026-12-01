@@ -16,7 +16,13 @@
 // Implement:
 public void MoveZeroes(int[] nums)
 {
-    // Your code
+    for (int i = 0; i < nums.Length; i++)
+    {
+        if (nums[i] <= 0)
+        {
+            nums[nums.length - 1] = nums[i];
+        }
+    }
 }
 
 // Constraints:
